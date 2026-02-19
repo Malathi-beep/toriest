@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Domo Tourist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2>🌍 Domo Tourist</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#booking">Bookings</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#map">Map</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="hero">
+    <h1>Explore Tourist Places</h1>
+    <input id="searchInput" placeholder="Search places (ooty, goa...)" />
+    <button onclick="filterPlaces()">Search</button>
+  </section>
+
+  <section id="destinations" class="cards">
+    <div class="card" data-name="ooty">Ooty</div>
+    <div class="card" data-name="goa">Goa</div>
+    <div class="card" data-name="kerala">Kerala</div>
+    <div class="card" data-name="pondicherry">Pondicherry</div>
+    <div class="card" data-name="chennai">Chennai</div>
+    <div class="card" data-name="madurai">Madurai</div>
+    <div class="card" data-name="coimbatore">Coimbatore</div>
+    <div class="card" data-name="thanjavur">Thanjavur</div>
+    <div class="card" data-name="munnar">Munnar</div>
+    <div class="card" data-name="kodaikanal">Kodaikanal</div>
+    <div class="card" data-name="rameswaram">Rameswaram</div>
+    <div class="card" data-name="kanyakumari">Kanyakumari</div>
+    <div class="card" data-name="delhi">Delhi</div>
+    <div class="card" data-name="jaipur">Jaipur</div>
+    <div class="card" data-name="patna">Patna</div>
+  </section>
+
+  <section id="booking" class="box">
+    <h2>Send Order / Booking</h2>
+    <input id="bname" placeholder="Your Name" />
+    <input id="bphone" placeholder="Phone Number" />
+    <input id="bplace" placeholder="Place" />
+    <button onclick="bookNow()">Send Order</button>
+    <p id="bookMsg"></p>
+  </section>
+
+  <section id="contact" class="box">
+    <h2>Contact Us</h2>
+    <input id="cname" placeholder="Your Name" />
+    <input id="cphone" placeholder="Phone Number" />
+    <textarea id="cmsg" placeholder="Your Message"></textarea>
+    <button onclick="sendContact()">Send</button>
+    <p id="contactMsg"></p>
+  </section>
+
+  <section id="map" class="box">
+    <h2>Map (Zoom)</h2>
+    <button onclick="showMap('ooty')">Ooty</button>
+    <button onclick="showMap('kodaikanal')">Kodaikanal</button>
+    <button onclick="showMap('munnar')">Munnar</button>
+    <button onclick="showMap('goa')">Goa</button>
+    <iframe id="mapFrame" src="https://www.google.com/maps?q=ooty&z=12&output=embed"></iframe>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
